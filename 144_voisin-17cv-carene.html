@@ -365,6 +365,7 @@
         .col-date { width: 10%; white-space: nowrap; }
         .col-remarques { width: 42%; font-size: 12px; }
         .col-remarques ul { margin: 0; padding-left: 15px; }
+            .variant-recap { display: block; background: #fef9c3; border: 1px solid #e5d88b; border-radius: 8px; padding: 0.45rem 0.75rem; margin: 0.35rem 0 0.5rem; font-size: 0.92rem; color: #3d2b1c; line-height: 1.45; }
     </style>
 </head>
 <body>
@@ -382,196 +383,767 @@
             <table class="custom-table">
                 <thead>
                     <tr>
-                        <th class="col-ref">Réf. ID</th>
+                        <th class="col-fab">FABRICANT</th>
+                        <th class="col-serie">SÉRIE</th>
+                        <th class="col-ref">Réf.</th>
+                        <th>ID</th>
+                        <th>Rang</th>
+                        <th>Sous rang</th>
+                        <th class="col-id">Réf. ID</th>
                         <th class="col-cond">CONDITIONNEMENT</th>
+                        <th class="col-date">DATE COND</th>
                         <th class="col-vehicule">VÉHICULE</th>
-                        <th class="col-couleur">COULEUR</th>
                         <th class="col-date">DATE PROD</th>
+                        <th class="col-couleur">COULEUR</th>
+                        <th>DÉCORATION</th>
+                        <th>CHÂSSIS</th>
+                        <th>COULEUR CHÂSSIS</th>
+                        <th style="display:none;" data-col-hidden="1">TYPE ROUES</th>
+                        <th style="display:none;" data-col-hidden="1">COULEUR ROUES</th>
+                        <th style="display:none;" data-col-hidden="1">PHARES</th>
+                        <th style="display:none;" data-col-hidden="1">COULEUR PHARES</th>
+                        <th style="display:none;" data-col-hidden="1">FEUX</th>
+                        <th style="display:none;" data-col-hidden="1">COULEUR FEUX</th>
+                        <th style="display:none;" data-col-hidden="1">SUSPENSIONS</th>
+                        <th style="display:none;" data-col-hidden="1">TRANSMISSION</th>
+                        <th style="display:none;" data-col-hidden="1">COULEUR TRANSMISSION</th>
+                        <th style="display:none;" data-col-hidden="1">ATTELAGE</th>
+                        <th style="display:none;" data-col-hidden="1">BÂCHE</th>
+                        <th style="display:none;" data-col-hidden="1">ÉTRAVE</th>
+                        <th style="display:none;" data-col-hidden="1">ACCESSOIRES</th>
                         <th class="col-remarques">REMARQUES</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td class="bg-yellow center">144-01A</td>
-                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id<br>(02-1966 / 03-1969)</td>
+                        <td class="center" rowspan="26">SOLIDO</td>
+                        <td class="center" rowspan="26">100</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">01</td>
+                        <td class="center">A</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-01">SOL-100-144-01A</a></td>
+                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id</td>
+                        <td class="bg-yellow center">(02-1966 / 03-1969)</td>
                         <td class="bg-yellow center" rowspan="26">VOISIN 17CV<br><br>Carène</td>
-                        <td class="bg-yellow center">Noir</td>
                         <td class="bg-yellow center">02-1966 / 12-1966</td>
+                        <td class="bg-yellow center">Noir</td>
+                        <td class="center"></td>
+                        <td class="center">Type I</td>
+                        <td class="center">Noir</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow"><strong>Généralités :</strong> <ul> <li>Présentée sur un socle plastique avec une boîte en plexiglas.</li> <li>le modèle n'est pas fixé, car le châssis est dépourvu d'un puits de vissage.</li> <li>Sur les premiers modèles, le support des roues de secours est plus court de 0,5 mm.</li> <li>Les portes s'ouvrent.</li> <li>Le pot d'échappement est en zamac anodisé.</li> <li>Les jantes sont en zamac anodisé.</li> <li>Les pneus sont en caoutchouc.</li> <li>Intérieur en plastique rouge.</li> <li>Contrairement à ce qui est mentionné sur la boîte, le modèle est composé de 43 pièces et non 42 !</li> </ul> <strong>Décoration :</strong> <ul> <li>Le tableau de bord est un adhésif noir.</li> <li>Planche d'autocollants comprenant : 1 cache-roue de secours avec immatriculation et une plaque d'immatriculation avant (numéro 2670 YA 3)</li> </ul></td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-01B</td>
-                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id<br>(02-1966 / 03-1969)</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">01</td>
+                        <td class="center">B</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-01">SOL-100-144-01B</a></td>
+                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id</td>
+                        <td class="bg-yellow center">(02-1966 / 03-1969)</td>
+                        <td class="bg-yellow center">02-1966 / 12-1966</td>
                         <td class="bg-yellow center">Bleu nuit métal</td>
-                        <td class="bg-yellow center">02-1966 / 12-1966</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Bleu nuit métal</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-01A</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-01C</td>
-                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id<br>(02-1966 / 03-1969)</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">01</td>
+                        <td class="center">C</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-01">SOL-100-144-01C</a></td>
+                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id</td>
+                        <td class="bg-yellow center">(02-1966 / 03-1969)</td>
+                        <td class="bg-yellow center">02-1966 / 12-1966</td>
                         <td class="bg-yellow center">Bleu nuit</td>
-                        <td class="bg-yellow center">02-1966 / 12-1966</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Bleu nuit</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-01A</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-01D</td>
-                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id<br>(02-1966 / 03-1969)</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">01</td>
+                        <td class="center">D</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-01">SOL-100-144-01D</a></td>
+                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id</td>
+                        <td class="bg-yellow center">(02-1966 / 03-1969)</td>
+                        <td class="bg-yellow center">02-1966 / 12-1966</td>
                         <td class="bg-yellow center">Crème</td>
-                        <td class="bg-yellow center">02-1966 / 12-1966</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Crème</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-01A</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-01E</td>
-                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id<br>(02-1966 / 03-1969)</td>
-                        <td class="bg-yellow center">Crème/Noir</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">01</td>
+                        <td class="center">E</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-01">SOL-100-144-01E</a></td>
+                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id</td>
+                        <td class="bg-yellow center">(02-1966 / 03-1969)</td>
                         <td class="bg-yellow center">02-1966 / 12-1966</td>
+                        <td class="bg-yellow center">Crème</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Noir</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-01A<br><br>⚠ Je n'ai jamais vu ce modèle. Je ne peux donc affirmer que le châssis soit doté ou non d'un puits de vissage.</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-01F</td>
-                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id<br>(02-1966 / 03-1969)</td>
-                        <td class="bg-yellow center">Gris clair</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">01</td>
+                        <td class="center">F</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-01">SOL-100-144-01F</a></td>
+                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id</td>
+                        <td class="bg-yellow center">(02-1966 / 03-1969)</td>
                         <td class="bg-yellow center">02-1966 / 12-1966</td>
+                        <td class="bg-yellow center">Gris clair</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Gris clair</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-01A</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-01G</td>
-                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id<br>(02-1966 / 03-1969)</td>
-                        <td class="bg-yellow center">Noir</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">01</td>
+                        <td class="center">G</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-01">SOL-100-144-01G</a></td>
+                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id</td>
+                        <td class="bg-yellow center">(02-1966 / 03-1969)</td>
                         <td class="bg-yellow center">02-1966 / 12-1966</td>
+                        <td class="bg-yellow center">Noir</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-01A<br><br>⚠ Intérieur beige (couleur non référencée par B. AZEMA)</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-01H</td>
-                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id<br>(02-1966 / 03-1969)</td>
-                        <td class="bg-yellow center">bleu marine/crème<br><i>(couleur non référencée par B. AZEMA)</i></td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">01</td>
+                        <td class="center">H</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-01">SOL-100-144-01H</a></td>
+                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id</td>
+                        <td class="bg-yellow center">(02-1966 / 03-1969)</td>
                         <td class="bg-yellow center">02-1966 / 12-1966</td>
+                        <td class="bg-yellow center">Bleu Marine<br><i>(couleur non référencée par B. AZEMA)</i></td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Crème</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-01A<br><br>J'émets quelques réserves quant à la véracité de ce modèle.</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-01I</td>
-                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id<br>(02-1966 / 03-1969)</td>
-                        <td class="bg-yellow center">Noir</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">01</td>
+                        <td class="center">I</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-01">SOL-100-144-01I</a></td>
+                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id</td>
+                        <td class="bg-yellow center">(02-1966 / 03-1969)</td>
                         <td class="bg-yellow center">02-1966 / 12-1966</td>
+                        <td class="bg-yellow center">Noir</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Noir</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow"><strong>Généralités :</strong> <ul> <li>Présentée sur un socle plastique avec une boîte en plexiglas.</li> <li>le modèle n'est pas fixé, car le châssis est dépourvu de puits de vissage.</li> <li>Les portes s'ouvrent.</li> <li>Le pot d'échappement est en zamac anodisé.</li> <li>⚠ Les jantes sont en zamac chromé.</li> <li>⚠ Les pneus sur jantes sont en vinyle.</li> <li>Le pneu de la seconde roue de secours est en caoutchouc.</li> <li>Intérieur en plastique rouge.</li> </ul> <strong>Décoration :</strong> <ul> <li>Le tableau de bord est un adhésif noir.</li> <li>Planche d'autocollants comprenant : 1 cache-roue de secours avec immatriculation et une plaque d'immatriculation avant (numéro 2670 YA 3).</li> </ul> <ul> <li>Le modèle est composé de 43 pièces.</li> </ul></td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-01J</td>
-                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id<br>(02-1966 / 03-1969)</td>
-                        <td class="bg-yellow center">bleu métal<br><i>(couleur non référencée par B. AZEMA)</i></td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">01</td>
+                        <td class="center">J</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-01">SOL-100-144-01J</a></td>
+                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id</td>
+                        <td class="bg-yellow center">(02-1966 / 03-1969)</td>
                         <td class="bg-yellow center">01-1967 / 03-1969</td>
+                        <td class="bg-yellow center">bleu métal<br><i>(couleur non référencée par B. AZEMA)</i></td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Bleu Métal</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow"><strong>Généralités :</strong> <ul> <li>Présentée sur un socle plastique avec une boîte en plexiglas.</li> <li>⚠ Le moule du châssis est modifié pour créer un puits de vissage. Ainsi, la miniature est fixée sur le socle plastique par une vis 6 pans.</li> <li>Les portes s'ouvrent.</li> <li>Le pot d'échappement est en zamac anodisé.</li> <li>Les jantes sont en zamac chromé.</li> <li>Les pneus sont en vinyle.</li> <li>Intérieur en plastique rouge.</li> </ul> <strong>Décoration :</strong> <ul> <li>Le tableau de bord est un adhésif noir.</li> <li>Planche d'autocollants comprenant : 1 cache-roue de secours avec immatriculation et une plaque d'immatriculation avant (numéro 2670 YA 3).</li> </ul> <ul> <li>Le modèle est composé de 43 pièces.</li> </ul></td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-01K</td>
-                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id<br>(02-1966 / 03-1969)</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">01</td>
+                        <td class="center">K</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-01">SOL-100-144-01K</a></td>
+                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id</td>
+                        <td class="bg-yellow center">(02-1966 / 03-1969)</td>
+                        <td class="bg-yellow center">01-1967 / 03-1969</td>
                         <td class="bg-yellow center">bleu clair métal<br><i>(couleur non référencée par B. AZEMA)</i></td>
-                        <td class="bg-yellow center">01-1967 / 03-1969</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">bleu clair métal</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-01J</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-01L</td>
-                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id<br>(02-1966 / 03-1969)</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">01</td>
+                        <td class="center">L</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-01">SOL-100-144-01L</a></td>
+                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id</td>
+                        <td class="bg-yellow center">(02-1966 / 03-1969)</td>
+                        <td class="bg-yellow center">01-1967 / 03-1969</td>
                         <td class="bg-yellow center">bleu gris métal<br><i>(couleur non référencée par B. AZEMA)</i></td>
-                        <td class="bg-yellow center">01-1967 / 03-1969</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">bleu gris métal</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-01J</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-01M</td>
-                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id<br>(02-1966 / 03-1969)</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">01</td>
+                        <td class="center">M</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-01">SOL-100-144-01M</a></td>
+                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id</td>
+                        <td class="bg-yellow center">(02-1966 / 03-1969)</td>
+                        <td class="bg-yellow center">01-1967 / 03-1969</td>
                         <td class="bg-yellow center">Or vert métal<br><i>(couleur non référencée par B. AZEMA)</i></td>
-                        <td class="bg-yellow center">01-1967 / 03-1969</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Or vert métal</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-01J</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-01N</td>
-                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id<br>(02-1966 / 03-1969)</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">01</td>
+                        <td class="center">N</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-01">SOL-100-144-01N</a></td>
+                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id</td>
+                        <td class="bg-yellow center">(02-1966 / 03-1969)</td>
+                        <td class="bg-yellow center">01-1967 / 03-1969</td>
                         <td class="bg-yellow center">Or beige métal<br><i>(couleur non référencée par B. AZEMA)</i></td>
-                        <td class="bg-yellow center">01-1967 / 03-1969</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Or beige métal</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-01J</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-01O</td>
-                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id<br>(02-1966 / 03-1969)</td>
-                        <td class="bg-yellow center">Gris beige/gris<br><i>(couleur non référencée par B. AZEMA)</i></td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">01</td>
+                        <td class="center">O</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-01">SOL-100-144-01O</a></td>
+                        <td class="bg-yellow center">Boîte Rouge<br><br>BAOT-Id</td>
+                        <td class="bg-yellow center">(02-1966 / 03-1969)</td>
                         <td class="bg-yellow center">02-1966 / 12-1966</td>
+                        <td class="bg-yellow center">Gris beige<br><i>(couleur non référencée par B. AZEMA)</i></td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Gris</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow"><strong>Généralités :</strong> <ul> <li>Présentée sur un socle plastique avec une boîte en plexiglas.</li> <li>le modèle n'est pas fixé, car le châssis est dépourvu d'un puits de vissage.</li> <li>Sur les premiers modèles, le support des roues de secours est plus court de 0,5 mm.</li> <li>Les portes s'ouvrent.</li> <li>Le pot d'échappement est en zamac anodisé.</li> <li>Les jantes sont en zamac anodisé.</li> <li>Les pneus sont en caoutchouc.</li> <li>Intérieur en plastique rouge.</li> <li>Contrairement à ce qui est mentionné sur la boîte, le modèle est composé de 43 pièces et non 42 !</li> </ul> <strong>Décoration :</strong> <ul> <li>Le tableau de bord est un adhésif noir.</li> <li>Planche d'autocollants comprenant : 1 cache-roue de secours avec immatriculation et une plaque d'immatriculation avant (numéro 2670 YA 3).</li> </ul></td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-02A</td>
-                        <td class="bg-yellow center">Boîte Rouge<br>(ouverture 1 face)<br><br>BAOT-II<br>(01-1967 / 03-1969)</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">02</td>
+                        <td class="center">A</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-02">SOL-100-144-02A</a></td>
+                        <td class="bg-yellow center">Boîte Rouge<br>(ouverture 1 face)<br><br>BAOT-II</td>
+                        <td class="bg-yellow center">(01-1967 / 03-1969)</td>
                         <td class="bg-yellow center">-</td>
                         <td class="bg-yellow center">-</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">A ce jour, je n'ai jamais rencontré le modèle dans ce type de boîte (BAOT-II). Ce qui laisse à penser que le type de boîte BAOT-Id fut commercialisé jusqu'au mois de mars 1969, à la veille de l'apparition de la boîte Rouge et Or (BAOT-III).</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-03A</td>
-                        <td class="bg-yellow center">Boîte Rouge/Or<br><br>BAOT-III<br>(04-1969 / 05-1976)</td>
-                        <td class="bg-yellow center">Bleu métal</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">03</td>
+                        <td class="center">A</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-03">SOL-100-144-03A</a></td>
+                        <td class="bg-yellow center">Boîte Rouge/Or<br><br>BAOT-III</td>
+                        <td class="bg-yellow center">(04-1969 / 05-1976)</td>
                         <td class="bg-yellow center">04-1969 / 05-1976</td>
+                        <td class="bg-yellow center">Bleu Métal</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Bleu Métal</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow"><strong>Généralités :</strong> <ul> <li>Présentée sur un socle plastique avec une boîte en plexiglas.</li> <li>Le châssis est pourvu de puits de vissage.</li> <li>Les portes s'ouvrent.</li> <li>Le pot d'échappement est en zamac anodisé.</li> <li>⚠ Les jantes sont en plastique chromé.</li> <li>Les pneus sur jantes sont en vinyle.</li> <li>Le pneu de la seconde roue de secours est en caoutchouc.</li> <li>Intérieur en plastique rouge.</li> </ul> <strong>Décoration :</strong> <ul> <li>Le tableau de bord est un adhésif noir.</li> <li>⚠ Planche d'autocollants des plaques minéralogiques n'est plus fournie avec la miniature.</li> </ul> <ul> <li>Le modèle est composé de 43 pièces.</li> </ul></td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-03B</td>
-                        <td class="bg-yellow center">Boîte Rouge/Or<br><br>BAOT-III<br>(04-1969 / 05-1976)</td>
-                        <td class="bg-yellow center">champagne</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">03</td>
+                        <td class="center">B</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-03">SOL-100-144-03B</a></td>
+                        <td class="bg-yellow center">Boîte Rouge/Or<br><br>BAOT-III</td>
+                        <td class="bg-yellow center">(04-1969 / 05-1976)</td>
                         <td class="bg-yellow center">04-1969 / 05-1976</td>
+                        <td class="bg-yellow center">Champagne</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Champagne</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-03A</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-04A</td>
-                        <td class="bg-yellow center">Boîte Bordeaux<br><br>BAOT-IVa<br>(12-1977 / 08-1978)</td>
-                        <td class="bg-yellow center">Noir</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">04</td>
+                        <td class="center">A</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-04">SOL-100-144-04A</a></td>
+                        <td class="bg-yellow center">Boîte Bordeaux<br><br>BAOT-IVa</td>
+                        <td class="bg-yellow center">(12-1977 / 08-1978)</td>
                         <td class="bg-yellow center">12-1977 / 08-1978</td>
+                        <td class="bg-yellow center">Noir</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Noir</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow"><strong>Généralités :</strong> <ul> <li>Présentée sur un socle plastique avec une boîte en plexiglas.</li> <li>Le châssis est pourvu d'un puits de vissage.</li> <li>Les portes ne s'ouvrent plus.</li> <li>Le tuyau d'échappement est supprimé.</li> <li>Les jantes sont en plastique chromé.</li> <li>Les pneus sur jantes sont en vinyle.</li> <li>Le pneu de la seconde roue de secours est remplacé par une pièce en plastique noir.</li> <li>Intérieur en plastique rouge.</li> </ul> <strong>Décoration :</strong> <ul> <li>Le tableau de bord est un adhésif noir.</li> </ul> <ul> <li>Le modèle est composé de 39 pièces.</li> </ul></td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-05A</td>
-                        <td class="bg-yellow center">Boîte Bordeaux<br><br>BAOT-IVb<br>(09-1978 / 09-1979)</td>
-                        <td class="bg-yellow center">Noir</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">05</td>
+                        <td class="center">A</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-05">SOL-100-144-05A</a></td>
+                        <td class="bg-yellow center">Boîte Bordeaux<br><br>BAOT-IVb</td>
+                        <td class="bg-yellow center">(09-1978 / 09-1979)</td>
                         <td class="bg-yellow center">09-1978 / 09-1979</td>
+                        <td class="bg-yellow center">Noir</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-04A<br><br>⚠ Le tableau de bord est un adhésif noir.</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-05B</td>
-                        <td class="bg-yellow center">Boîte Bordeaux<br><br>BAOT-IVb<br>(09-1978 / 09-1979)</td>
-                        <td class="bg-yellow center">Noir</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">05</td>
+                        <td class="center">B</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-05">SOL-100-144-05B</a></td>
+                        <td class="bg-yellow center">Boîte Bordeaux<br><br>BAOT-IVb</td>
+                        <td class="bg-yellow center">(09-1978 / 09-1979)</td>
                         <td class="bg-yellow center">09-1978 / 09-1979</td>
+                        <td class="bg-yellow center">Noir</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Noir</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-04A<br><br>⚠ Le tableau de bord est un adhésif gris clair.</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-05C</td>
-                        <td class="bg-yellow center">Boîte Bordeaux<br><br>BAOT-IVb<br>(09-1978 / 09-1979)</td>
-                        <td class="bg-yellow center">Crème clair/Noir</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">05</td>
+                        <td class="center">C</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-05">SOL-100-144-05C</a></td>
+                        <td class="bg-yellow center">Boîte Bordeaux<br><br>BAOT-IVb</td>
+                        <td class="bg-yellow center">(09-1978 / 09-1979)</td>
                         <td class="bg-yellow center">09-1978 / 09-1979</td>
+                        <td class="bg-yellow center">Crème clair</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Noir</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-04A<br><br>⚠ Le tableau de bord est un adhésif marron.</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-06A</td>
-                        <td class="bg-yellow center">Boîte Noire<br>(ouverture 2 faces)<br><br>BAOT-V<br>(10-1979 / 03-1980)</td>
-                        <td class="bg-yellow center">Crème clair/Noir</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">06</td>
+                        <td class="center">A</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-06">SOL-100-144-06A</a></td>
+                        <td class="bg-yellow center">Boîte Noire<br>(ouverture 2 faces)<br><br>BAOT-V</td>
+                        <td class="bg-yellow center">(10-1979 / 03-1980)</td>
                         <td class="bg-yellow center">10-1979 / 03-1980</td>
+                        <td class="bg-yellow center">Crème clair</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Noir</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-05C</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-07A</td>
-                        <td class="bg-yellow center">Boîte Noire<br>(ouverture 3 faces)<br><br>BAOT-VI<br>(04-1980 / 11-1981)</td>
-                        <td class="bg-yellow center">Crème clair/Noir</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">07</td>
+                        <td class="center">A</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-07">SOL-100-144-07A</a></td>
+                        <td class="bg-yellow center">Boîte Noire<br>(ouverture 3 faces)<br><br>BAOT-VI</td>
+                        <td class="bg-yellow center">(04-1980 / 11-1981)</td>
                         <td class="bg-yellow center">04-1980 / 11-1981</td>
+                        <td class="bg-yellow center">Crème clair</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Noir</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-05C</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-07B</td>
-                        <td class="bg-yellow center">Boîte Noire<br>(ouverture 3 faces)<br><br>BAOT-VI<br>(04-1980 / 11-1981)</td>
-                        <td class="bg-yellow center">Jaune pâle/noir</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">07</td>
+                        <td class="center">B</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-07">SOL-100-144-07B</a></td>
+                        <td class="bg-yellow center">Boîte Noire<br>(ouverture 3 faces)<br><br>BAOT-VI</td>
+                        <td class="bg-yellow center">(04-1980 / 11-1981)</td>
                         <td class="bg-yellow center">04-1980 / 11-1981</td>
+                        <td class="bg-yellow center">Jaune pâle</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Noir</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-05C</td>
                     </tr>
                     <tr>
-                        <td class="bg-yellow center">144-08A</td>
-                        <td class="bg-yellow center">socle noir<br><br>BAOT-VII<br>(12-1981 / X-1983)</td>
-                        <td class="bg-yellow center">Jaune pâle/noir</td>
+                        <td class="bg-yellow center bold">144</td>
+                        <td class="center">08</td>
+                        <td class="center">A</td>
+                        <td class="center"></td>
+                        <td class="bg-yellow center"><a href="#chap-144-08">SOL-100-144-08A</a></td>
+                        <td class="bg-yellow center">socle noir<br><br>BAOT-VII</td>
+                        <td class="bg-yellow center">(12-1981 / X-1983)</td>
                         <td class="bg-yellow center">12-1981 / X-1983</td>
+                        <td class="bg-yellow center">Jaune pâle</td>
+                        <td class="center"></td>
+                        <td class="center"></td>
+                        <td class="center">Noir</td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
+                        <td class="center" style="display:none;" data-col-hidden="1"></td>
                         <td class="bg-yellow">Idem 144-05C</td>
                     </tr>
                 </tbody>
@@ -580,274 +1152,300 @@
         <!-- ========== FIN DU TABLEAU ========== -->
 
         <!-- ========== Réf. 144 : BAOT-Id ========== -->
-        <div class="chrono-section">
+        <div class="chrono-section" id="chap-144-01">
             <h2>Réf. 144 : BAOT-Id <span class="date-badge">02-1966 / 03-1969</span></h2>
         </div>
         <div class="box-card">
             <div class="variant-block">
-                <strong style="font-size: 1.1rem; color: #4e3826;">BAOT-Id</strong> <span class="box-dates">(02-1966 / 03-1969)</span> <strong style="font-size: 1.1rem; color: #4e3826;">Réf. ID : 144-01(x)</strong> <span class="variant-date">(02-1966 / 03-1969)</span>
-                <br><br><strong>Réf. ID : 144-01A</strong> (Noir)
+                <strong style="font-size: 1.1rem; color: #4e3826;">Boîte Rouge BAOT-Id</strong> <span class="box-dates">(02-1966 / 03-1969)</span> <strong style="font-size: 1.1rem; color: #4e3826;">Réf. ID : 144-01(x)</strong> <span class="variant-date">(02-1966 / 03-1969)</span>
+                <br><br><strong>Réf. ID : SOL-100-144-01A</strong>
+                <div class="variant-recap">couleur : Noir - châssis : Type I - couleur châssis : Noir</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/C1dG59wB/144-1A-VOISIN-CARENE-1934-N-1-008.jpg" alt="144-01A 06"></span>
-                        <span class="photo-item" data-caption="144 - 144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/bJdxr4qs/144-1A-VOISIN-CARENE-1934-N-1-004.jpg" alt="144-01A 02"></span>
-                        <span class="photo-item" data-caption="144 - 144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/hjhLvNKh/144-1A-VOISIN-CARENE-1934-N-1-003.jpg" alt="144-01A 01"></span>
-                        <span class="photo-item" data-caption="144 - 144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/xCqv8B9k/144-1A-VOISIN-CARENE-1934-N-1-005.jpg" alt="144-01A 03"></span>
-                        <span class="photo-item" data-caption="144 - 144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/PxNWJ0dC/144-1A-VOISIN-CARENE-1934-N-1-006.jpg" alt="144-01A 04"></span>
-                        <span class="photo-item" data-caption="144 - 144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/63TrqFBv/144-1A-VOISIN-CARENE-1934-N-1-007.jpg" alt="144-01A 05"></span>
-                        <span class="photo-item" data-caption="144 - 144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/85sRcxTv/144-1A-VOISIN-CARENE-1934-N-1-009.jpg" alt="144-01A 07"></span>
-                        <span class="photo-item" data-caption="144 - 144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/0QrYjh9m/144-1A-VOISIN-CARENE-1934-N-1-010.jpg" alt="144-01A 08"></span>
-                        <span class="photo-item" data-caption="144 - 144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/3RWXNz32/144-1A-VOISIN-CARENE-1934-N-1-011.jpg" alt="144-01A 09"></span>
-                        <span class="photo-item" data-caption="144 - 144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/V65qv2zn/144-1A-VOISIN-CARENE-1934-N-1-012.jpg" alt="144-01A 10"></span>
-                        <span class="photo-item" data-caption="144 - 144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/nzM4rNnY/144-1A-VOISIN-CARENE-1934-N-1-014.jpg" alt="144-01A 11"></span>
-                        <span class="photo-item" data-caption="144 - 144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/QtVQCvjq/144-1A-VOISIN-CARENE-1934-N-1-015.jpg" alt="144-01A 12"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/C1dG59wB/144-1A-VOISIN-CARENE-1934-N-1-008.jpg" alt="SOL-100-144-01A 06"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/bJdxr4qs/144-1A-VOISIN-CARENE-1934-N-1-004.jpg" alt="SOL-100-144-01A 02"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/hjhLvNKh/144-1A-VOISIN-CARENE-1934-N-1-003.jpg" alt="SOL-100-144-01A 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/xCqv8B9k/144-1A-VOISIN-CARENE-1934-N-1-005.jpg" alt="SOL-100-144-01A 03"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/PxNWJ0dC/144-1A-VOISIN-CARENE-1934-N-1-006.jpg" alt="SOL-100-144-01A 04"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/63TrqFBv/144-1A-VOISIN-CARENE-1934-N-1-007.jpg" alt="SOL-100-144-01A 05"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/85sRcxTv/144-1A-VOISIN-CARENE-1934-N-1-009.jpg" alt="SOL-100-144-01A 07"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/0QrYjh9m/144-1A-VOISIN-CARENE-1934-N-1-010.jpg" alt="SOL-100-144-01A 08"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/3RWXNz32/144-1A-VOISIN-CARENE-1934-N-1-011.jpg" alt="SOL-100-144-01A 09"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/V65qv2zn/144-1A-VOISIN-CARENE-1934-N-1-012.jpg" alt="SOL-100-144-01A 10"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/nzM4rNnY/144-1A-VOISIN-CARENE-1934-N-1-014.jpg" alt="SOL-100-144-01A 11"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01A - VOISIN 17CV Carène"><img src="https://i.postimg.cc/QtVQCvjq/144-1A-VOISIN-CARENE-1934-N-1-015.jpg" alt="SOL-100-144-01A 12"></span>
                     </div>
                 </div>
-                <br><strong>Réf. ID : 144-01B</strong> (Bleu nuit métal)
+                <br><strong>Réf. ID : SOL-100-144-01B</strong>
+                <div class="variant-recap">couleur : Bleu nuit métal - couleur châssis : Bleu nuit métal</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-01B - VOISIN 17CV Carène"><img src="https://i.postimg.cc/HxHGC4mq/144-1B-VOISIN-CARENE-1934-001.jpg" alt="144-01B 01"></span>
-                        <span class="photo-item" data-caption="144 - 144-01B - VOISIN 17CV Carène"><img src="https://i.postimg.cc/W3jRP6jR/144-1B-VOISIN-CARENE-1934-002.jpg" alt="144-01B 02"></span>
-                        <span class="photo-item" data-caption="144 - 144-01B - VOISIN 17CV Carène"><img src="https://i.postimg.cc/B6sWGc3d/144-1B-VOISIN-CARENE-1934-003.jpg" alt="144-01B 03"></span>
-                        <span class="photo-item" data-caption="144 - 144-01B - VOISIN 17CV Carène"><img src="https://i.postimg.cc/C1YyVH09/144-1B-VOISIN-CARENE-1934-004.jpg" alt="144-01B 04"></span>
-                        <span class="photo-item" data-caption="144 - 144-01B - VOISIN 17CV Carène"><img src="https://i.postimg.cc/xCYrSyYV/144-1B-VOISIN-CARENE-1934-005.jpg" alt="144-01B 05"></span>
-                        <span class="photo-item" data-caption="144 - 144-01B - VOISIN 17CV Carène"><img src="https://i.postimg.cc/pTxNtYxH/144-1B-VOISIN-CARENE-1934-006.jpg" alt="144-01B 06"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01B - VOISIN 17CV Carène"><img src="https://i.postimg.cc/HxHGC4mq/144-1B-VOISIN-CARENE-1934-001.jpg" alt="SOL-100-144-01B 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01B - VOISIN 17CV Carène"><img src="https://i.postimg.cc/W3jRP6jR/144-1B-VOISIN-CARENE-1934-002.jpg" alt="SOL-100-144-01B 02"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01B - VOISIN 17CV Carène"><img src="https://i.postimg.cc/B6sWGc3d/144-1B-VOISIN-CARENE-1934-003.jpg" alt="SOL-100-144-01B 03"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01B - VOISIN 17CV Carène"><img src="https://i.postimg.cc/C1YyVH09/144-1B-VOISIN-CARENE-1934-004.jpg" alt="SOL-100-144-01B 04"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01B - VOISIN 17CV Carène"><img src="https://i.postimg.cc/xCYrSyYV/144-1B-VOISIN-CARENE-1934-005.jpg" alt="SOL-100-144-01B 05"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01B - VOISIN 17CV Carène"><img src="https://i.postimg.cc/pTxNtYxH/144-1B-VOISIN-CARENE-1934-006.jpg" alt="SOL-100-144-01B 06"></span>
                     </div>
                 </div>
-                <br><strong>Réf. ID : 144-01C</strong> (Bleu nuit)
+                <br><strong>Réf. ID : SOL-100-144-01C</strong>
+                <div class="variant-recap">couleur : Bleu nuit - couleur châssis : Bleu nuit</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-01C - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-01C+01" alt="144-01C 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01C - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-01C+01" alt="SOL-100-144-01C 01"></span>
                     </div>
                 </div>
-                <br><strong>Réf. ID : 144-01D</strong> (Crème)
+                <br><strong>Réf. ID : SOL-100-144-01D</strong>
+                <div class="variant-recap">couleur : Crème - couleur châssis : Crème</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-01D - VOISIN 17CV Carène"><img src="https://i.postimg.cc/gcC79HKD/144-1D-VOISIN-CARENE-1934-001.jpg" alt="144-01D 01"></span>
-                        <span class="photo-item" data-caption="144 - 144-01D - VOISIN 17CV Carène"><img src="https://i.postimg.cc/Df9NVPc6/144-1D-VOISIN-CARENE-1934-002.jpg" alt="144-01D 02"></span>
-                        <span class="photo-item" data-caption="144 - 144-01D - VOISIN 17CV Carène"><img src="https://i.postimg.cc/mZvnxySV/144-1D-VOISIN-CARENE-1934-003.jpg" alt="144-01D 03"></span>
-                        <span class="photo-item" data-caption="144 - 144-01D - VOISIN 17CV Carène"><img src="https://i.postimg.cc/WpByRw7X/144-1D-VOISIN-CARENE-1934-004.jpg" alt="144-01D 04"></span>
-                        <span class="photo-item" data-caption="144 - 144-01D - VOISIN 17CV Carène"><img src="https://i.postimg.cc/BZrzWBCh/144-1D-VOISIN-CARENE-1934-005.jpg" alt="144-01D 05"></span>
-                        <span class="photo-item" data-caption="144 - 144-01D - VOISIN 17CV Carène"><img src="https://i.postimg.cc/jqp1V4hg/144-1D-VOISIN-CARENE-1934-006.jpg" alt="144-01D 06"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01D - VOISIN 17CV Carène"><img src="https://i.postimg.cc/gcC79HKD/144-1D-VOISIN-CARENE-1934-001.jpg" alt="SOL-100-144-01D 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01D - VOISIN 17CV Carène"><img src="https://i.postimg.cc/Df9NVPc6/144-1D-VOISIN-CARENE-1934-002.jpg" alt="SOL-100-144-01D 02"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01D - VOISIN 17CV Carène"><img src="https://i.postimg.cc/mZvnxySV/144-1D-VOISIN-CARENE-1934-003.jpg" alt="SOL-100-144-01D 03"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01D - VOISIN 17CV Carène"><img src="https://i.postimg.cc/WpByRw7X/144-1D-VOISIN-CARENE-1934-004.jpg" alt="SOL-100-144-01D 04"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01D - VOISIN 17CV Carène"><img src="https://i.postimg.cc/BZrzWBCh/144-1D-VOISIN-CARENE-1934-005.jpg" alt="SOL-100-144-01D 05"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01D - VOISIN 17CV Carène"><img src="https://i.postimg.cc/jqp1V4hg/144-1D-VOISIN-CARENE-1934-006.jpg" alt="SOL-100-144-01D 06"></span>
                     </div>
                 </div>
-                <br><strong>Réf. ID : 144-01E</strong> (Crème/Noir)
+                <br><strong>Réf. ID : SOL-100-144-01E</strong>
+                <div class="variant-recap">couleur : Crème - couleur châssis : Noir</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-01E - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-01E+01" alt="144-01E 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01E - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-01E+01" alt="SOL-100-144-01E 01"></span>
                     </div>
                 </div>
-                <br><strong>Réf. ID : 144-01F</strong> (Gris clair)
+                <br><strong>Réf. ID : SOL-100-144-01F</strong>
+                <div class="variant-recap">couleur : Gris clair - couleur châssis : Gris clair</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-01F - VOISIN 17CV Carène"><img src="https://i.postimg.cc/wMpD2Mhf/144-1F-VOISIN-CARENE-1934-001.jpg" alt="144-01F 01"></span>
-                        <span class="photo-item" data-caption="144 - 144-01F - VOISIN 17CV Carène"><img src="https://i.postimg.cc/90hyb0GL/144-1F-VOISIN-CARENE-1934-002.jpg" alt="144-01F 02"></span>
-                        <span class="photo-item" data-caption="144 - 144-01F - VOISIN 17CV Carène"><img src="https://i.postimg.cc/Kj2tfjns/144-1F-VOISIN-CARENE-1934-003.jpg" alt="144-01F 03"></span>
-                        <span class="photo-item" data-caption="144 - 144-01F - VOISIN 17CV Carène"><img src="https://i.postimg.cc/2yDnGy4H/144-1F-VOISIN-CARENE-1934-004.jpg" alt="144-01F 04"></span>
-                        <span class="photo-item" data-caption="144 - 144-01F - VOISIN 17CV Carène"><img src="https://i.postimg.cc/GtCvKtkf/144-1F-VOISIN-CARENE-1934-005.jpg" alt="144-01F 05"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01F - VOISIN 17CV Carène"><img src="https://i.postimg.cc/wMpD2Mhf/144-1F-VOISIN-CARENE-1934-001.jpg" alt="SOL-100-144-01F 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01F - VOISIN 17CV Carène"><img src="https://i.postimg.cc/90hyb0GL/144-1F-VOISIN-CARENE-1934-002.jpg" alt="SOL-100-144-01F 02"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01F - VOISIN 17CV Carène"><img src="https://i.postimg.cc/Kj2tfjns/144-1F-VOISIN-CARENE-1934-003.jpg" alt="SOL-100-144-01F 03"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01F - VOISIN 17CV Carène"><img src="https://i.postimg.cc/2yDnGy4H/144-1F-VOISIN-CARENE-1934-004.jpg" alt="SOL-100-144-01F 04"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01F - VOISIN 17CV Carène"><img src="https://i.postimg.cc/GtCvKtkf/144-1F-VOISIN-CARENE-1934-005.jpg" alt="SOL-100-144-01F 05"></span>
                     </div>
                 </div>
-                <br><strong>Réf. ID : 144-01G</strong> (Noir)
+                <br><strong>Réf. ID : SOL-100-144-01G</strong>
+                <div class="variant-recap">Noir</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-01G - VOISIN 17CV Carène"><img src="https://i.postimg.cc/DZyTXdNH/s-l1600.jpg" alt="144-01G 01"></span>
-                        <span class="photo-item" data-caption="144 - 144-01G - VOISIN 17CV Carène"><img src="https://i.postimg.cc/SsNhM7Pw/s-l16002.jpg" alt="144-01G 02"></span>
-                        <span class="photo-item" data-caption="144 - 144-01G - VOISIN 17CV Carène"><img src="https://i.postimg.cc/wvTpmcrn/s-l16003.jpg" alt="144-01G 03"></span>
-                        <span class="photo-item" data-caption="144 - 144-01G - VOISIN 17CV Carène"><img src="https://i.postimg.cc/635XvLPk/s-l16004.jpg" alt="144-01G 04"></span>
-                        <span class="photo-item" data-caption="144 - 144-01G - VOISIN 17CV Carène"><img src="https://i.postimg.cc/Qtx3TkPL/s-l16005.jpg" alt="144-01G 05"></span>
-                        <span class="photo-item" data-caption="144 - 144-01G - VOISIN 17CV Carène"><img src="https://i.postimg.cc/LXCMBgdy/s-l16006.jpg" alt="144-01G 06"></span>
-                        <span class="photo-item" data-caption="144 - 144-01G - VOISIN 17CV Carène"><img src="https://i.postimg.cc/gJSPqL9g/s-l16007.jpg" alt="144-01G 07"></span>
-                        <span class="photo-item" data-caption="144 - 144-01G - VOISIN 17CV Carène"><img src="https://i.postimg.cc/1tCZcVxJ/s-l16008.jpg" alt="144-01G 08"></span>
-                        <span class="photo-item" data-caption="144 - 144-01G - VOISIN 17CV Carène"><img src="https://i.postimg.cc/85KVBf8K/s-l16009.jpg" alt="144-01G 09"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01G - VOISIN 17CV Carène"><img src="https://i.postimg.cc/DZyTXdNH/s-l1600.jpg" alt="SOL-100-144-01G 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01G - VOISIN 17CV Carène"><img src="https://i.postimg.cc/SsNhM7Pw/s-l16002.jpg" alt="SOL-100-144-01G 02"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01G - VOISIN 17CV Carène"><img src="https://i.postimg.cc/wvTpmcrn/s-l16003.jpg" alt="SOL-100-144-01G 03"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01G - VOISIN 17CV Carène"><img src="https://i.postimg.cc/635XvLPk/s-l16004.jpg" alt="SOL-100-144-01G 04"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01G - VOISIN 17CV Carène"><img src="https://i.postimg.cc/Qtx3TkPL/s-l16005.jpg" alt="SOL-100-144-01G 05"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01G - VOISIN 17CV Carène"><img src="https://i.postimg.cc/LXCMBgdy/s-l16006.jpg" alt="SOL-100-144-01G 06"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01G - VOISIN 17CV Carène"><img src="https://i.postimg.cc/gJSPqL9g/s-l16007.jpg" alt="SOL-100-144-01G 07"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01G - VOISIN 17CV Carène"><img src="https://i.postimg.cc/1tCZcVxJ/s-l16008.jpg" alt="SOL-100-144-01G 08"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01G - VOISIN 17CV Carène"><img src="https://i.postimg.cc/85KVBf8K/s-l16009.jpg" alt="SOL-100-144-01G 09"></span>
                     </div>
                 </div>
-                <br><strong>Réf. ID : 144-01H</strong> (bleu marine/crème)
+                <br><strong>Réf. ID : SOL-100-144-01H</strong>
+                <div class="variant-recap">couleur : Bleu Marine (couleur non référencée par B. AZEMA) - couleur châssis : Crème</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-01H - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-01H+01" alt="144-01H 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01H - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-01H+01" alt="SOL-100-144-01H 01"></span>
                     </div>
                 </div>
-                <br><strong>Réf. ID : 144-01I</strong> (Noir, jantes zamac chromées, pneus vinyle)
+                <br><strong>Réf. ID : SOL-100-144-01I</strong>
+                <div class="variant-recap">couleur : Noir - couleur châssis : Noir</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-01I - VOISIN 17CV Carène"><img src="https://i.postimg.cc/BZmvMtcT/IMG-20240923-165238.jpg" alt="144-01I 01"></span>
-                        <span class="photo-item" data-caption="144 - 144-01I - VOISIN 17CV Carène"><img src="https://i.postimg.cc/XNsvQXcw/IMG-20240923-165327.jpg" alt="144-01I 02"></span>
-                        <span class="photo-item" data-caption="144 - 144-01I - VOISIN 17CV Carène"><img src="https://i.postimg.cc/66MQYTLC/IMG-20240923-165513.jpg" alt="144-01I 03"></span>
-                        <span class="photo-item" data-caption="144 - 144-01I - VOISIN 17CV Carène"><img src="https://i.postimg.cc/VsKND5BM/IMG-20240923-165523.jpg" alt="144-01I 04"></span>
-                        <span class="photo-item" data-caption="144 - 144-01I - VOISIN 17CV Carène"><img src="https://i.postimg.cc/2j0523Fd/IMG-20240923-165541.jpg" alt="144-01I 05"></span>
-                        <span class="photo-item" data-caption="144 - 144-01I - VOISIN 17CV Carène"><img src="https://i.postimg.cc/gcg0Nrqq/IMG-20241124-120905.jpg" alt="144-01I 06"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01I - VOISIN 17CV Carène"><img src="https://i.postimg.cc/BZmvMtcT/IMG-20240923-165238.jpg" alt="SOL-100-144-01I 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01I - VOISIN 17CV Carène"><img src="https://i.postimg.cc/XNsvQXcw/IMG-20240923-165327.jpg" alt="SOL-100-144-01I 02"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01I - VOISIN 17CV Carène"><img src="https://i.postimg.cc/66MQYTLC/IMG-20240923-165513.jpg" alt="SOL-100-144-01I 03"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01I - VOISIN 17CV Carène"><img src="https://i.postimg.cc/VsKND5BM/IMG-20240923-165523.jpg" alt="SOL-100-144-01I 04"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01I - VOISIN 17CV Carène"><img src="https://i.postimg.cc/2j0523Fd/IMG-20240923-165541.jpg" alt="SOL-100-144-01I 05"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01I - VOISIN 17CV Carène"><img src="https://i.postimg.cc/gcg0Nrqq/IMG-20241124-120905.jpg" alt="SOL-100-144-01I 06"></span>
                     </div>
                 </div>
-                <br><strong>Réf. ID : 144-01J</strong> (bleu métal)
+                <br><strong>Réf. ID : SOL-100-144-01J</strong>
+                <div class="variant-recap">couleur : bleu métal (couleur non référencée par B. AZEMA) - couleur châssis : Bleu Métal</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-01J - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-01J+01" alt="144-01J 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01J - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-01J+01" alt="SOL-100-144-01J 01"></span>
                     </div>
                 </div>
-                <br><strong>Réf. ID : 144-01K</strong> (bleu clair métal)
+                <br><strong>Réf. ID : SOL-100-144-01K</strong>
+                <div class="variant-recap">couleur : bleu clair métal (couleur non référencée par B. AZEMA) - couleur châssis : bleu clair métal</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-01K - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-01K+01" alt="144-01K 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01K - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-01K+01" alt="SOL-100-144-01K 01"></span>
                     </div>
                 </div>
-                <br><strong>Réf. ID : 144-01L</strong> (bleu gris métal)
+                <br><strong>Réf. ID : SOL-100-144-01L</strong>
+                <div class="variant-recap">couleur : bleu gris métal (couleur non référencée par B. AZEMA) - couleur châssis : bleu gris métal</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-01L - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-01L+01" alt="144-01L 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01L - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-01L+01" alt="SOL-100-144-01L 01"></span>
                     </div>
                 </div>
-                <br><strong>Réf. ID : 144-01M</strong> (Or vert métal)
+                <br><strong>Réf. ID : SOL-100-144-01M</strong>
+                <div class="variant-recap">couleur : Or vert métal (couleur non référencée par B. AZEMA) - couleur châssis : Or vert métal</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-01M - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-01M+01" alt="144-01M 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01M - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-01M+01" alt="SOL-100-144-01M 01"></span>
                     </div>
                 </div>
-                <br><strong>Réf. ID : 144-01N</strong> (Or beige métal)
+                <br><strong>Réf. ID : SOL-100-144-01N</strong>
+                <div class="variant-recap">couleur : Or beige métal (couleur non référencée par B. AZEMA) - couleur châssis : Or beige métal</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-01N - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-01N+01" alt="144-01N 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01N - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-01N+01" alt="SOL-100-144-01N 01"></span>
                     </div>
                 </div>
-                <br><strong>Réf. ID : 144-01O</strong> (Gris beige/gris)
+                <br><strong>Réf. ID : SOL-100-144-01O</strong>
+                <div class="variant-recap">couleur : Gris beige (couleur non référencée par B. AZEMA) - couleur châssis : Gris</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-01O - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-01O+01" alt="144-01O 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-01O - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-01O+01" alt="SOL-100-144-01O 01"></span>
                     </div>
                 </div>
             </div>
         </div>
 
         <!-- ========== Réf. 144 : BAOT-II ========== -->
-        <div class="chrono-section">
+        <div class="chrono-section" id="chap-144-02">
             <h2>Réf. 144 : BAOT-II <span class="date-badge">01-1967 / 03-1969</span></h2>
         </div>
         <div class="box-card">
             <div class="variant-block">
-                <strong style="font-size: 1.1rem; color: #4e3826;">BAOT-II</strong> <span class="box-dates">(01-1967 / 03-1969)</span> <strong style="font-size: 1.1rem; color: #4e3826;">Réf. ID : 144-02A</strong> <span class="variant-date"></span>
-                <br><br><strong>Réf. ID : 144-02A</strong> (Boîte Rouge, ouverture 1 face)
+                <strong style="font-size: 1.1rem; color: #4e3826;">Boîte Rouge (ouverture 1 face) BAOT-II</strong> <span class="box-dates">(01-1967 / 03-1969)</span> <strong style="font-size: 1.1rem; color: #4e3826;">Réf. ID : 144-02(x)</strong> <span class="variant-date"></span>
+                <br><br><strong>Réf. ID : SOL-100-144-02A</strong>
+                <div class="variant-recap">Boîte Rouge, ouverture 1 face</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-02A - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-02A+01" alt="144-02A 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-02A - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-02A+01" alt="SOL-100-144-02A 01"></span>
                     </div>
                 </div>
             </div>
         </div>
 
         <!-- ========== Réf. 144 : BAOT-III ========== -->
-        <div class="chrono-section">
+        <div class="chrono-section" id="chap-144-03">
             <h2>Réf. 144 : BAOT-III <span class="date-badge">04-1969 / 05-1976</span></h2>
         </div>
         <div class="box-card">
             <div class="variant-block">
-                <strong style="font-size: 1.1rem; color: #4e3826;">BAOT-III</strong> <span class="box-dates">(04-1969 / 05-1976)</span> <strong style="font-size: 1.1rem; color: #4e3826;">Réf. ID : 144-03(x)</strong> <span class="variant-date">(04-1969 / 05-1976)</span>
-                <br><br><strong>Réf. ID : 144-03A</strong> (Bleu métal)
+                <strong style="font-size: 1.1rem; color: #4e3826;">Boîte Rouge/Or BAOT-III</strong> <span class="box-dates">(04-1969 / 05-1976)</span> <strong style="font-size: 1.1rem; color: #4e3826;">Réf. ID : 144-03(x)</strong> <span class="variant-date">(04-1969 / 05-1976)</span>
+                <br><br><strong>Réf. ID : SOL-100-144-03A</strong>
+                <div class="variant-recap">couleur : Bleu Métal - couleur châssis : Bleu Métal</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-03A - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-03A+01" alt="144-03A 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-03A - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-03A+01" alt="SOL-100-144-03A 01"></span>
                     </div>
                 </div>
-                <br><strong>Réf. ID : 144-03B</strong> (champagne)
+                <br><strong>Réf. ID : SOL-100-144-03B</strong>
+                <div class="variant-recap">couleur : Champagne - couleur châssis : Champagne</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-03B - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-03B+01" alt="144-03B 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-03B - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-03B+01" alt="SOL-100-144-03B 01"></span>
                     </div>
                 </div>
             </div>
         </div>
 
         <!-- ========== Réf. 144 : BAOT-IVa ========== -->
-        <div class="chrono-section">
+        <div class="chrono-section" id="chap-144-04">
             <h2>Réf. 144 : BAOT-IVa <span class="date-badge">12-1977 / 08-1978</span></h2>
         </div>
         <div class="box-card">
             <div class="variant-block">
-                <strong style="font-size: 1.1rem; color: #4e3826;">BAOT-IVa</strong> <span class="box-dates">(12-1977 / 08-1978)</span> <strong style="font-size: 1.1rem; color: #4e3826;">Réf. ID : 144-04A</strong> <span class="variant-date">(12-1977 / 08-1978)</span>
-                <br><br><strong>Réf. ID : 144-04A</strong> (Noir)
+                <strong style="font-size: 1.1rem; color: #4e3826;">Boîte Bordeaux BAOT-IVa</strong> <span class="box-dates">(12-1977 / 08-1978)</span> <strong style="font-size: 1.1rem; color: #4e3826;">Réf. ID : 144-04(x)</strong> <span class="variant-date">(12-1977 / 08-1978)</span>
+                <br><br><strong>Réf. ID : SOL-100-144-04A</strong>
+                <div class="variant-recap">couleur : Noir - couleur châssis : Noir</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-04A - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-04A+01" alt="144-04A 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-04A - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-04A+01" alt="SOL-100-144-04A 01"></span>
                     </div>
                 </div>
             </div>
         </div>
 
         <!-- ========== Réf. 144 : BAOT-IVb ========== -->
-        <div class="chrono-section">
+        <div class="chrono-section" id="chap-144-05">
             <h2>Réf. 144 : BAOT-IVb <span class="date-badge">09-1978 / 09-1979</span></h2>
         </div>
         <div class="box-card">
             <div class="variant-block">
-                <strong style="font-size: 1.1rem; color: #4e3826;">BAOT-IVb</strong> <span class="box-dates">(09-1978 / 09-1979)</span> <strong style="font-size: 1.1rem; color: #4e3826;">Réf. ID : 144-05(x)</strong> <span class="variant-date">(09-1978 / 09-1979)</span>
-                <br><br><strong>Réf. ID : 144-05A</strong> (Noir)
+                <strong style="font-size: 1.1rem; color: #4e3826;">Boîte Bordeaux BAOT-IVb</strong> <span class="box-dates">(09-1978 / 09-1979)</span> <strong style="font-size: 1.1rem; color: #4e3826;">Réf. ID : 144-05(x)</strong> <span class="variant-date">(09-1978 / 09-1979)</span>
+                <br><br><strong>Réf. ID : SOL-100-144-05A</strong>
+                <div class="variant-recap">Noir</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-05A - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-05A+01" alt="144-05A 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-05A - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-05A+01" alt="SOL-100-144-05A 01"></span>
                     </div>
                 </div>
-                <br><strong>Réf. ID : 144-05B</strong> (Noir)
+                <br><strong>Réf. ID : SOL-100-144-05B</strong>
+                <div class="variant-recap">couleur : Noir - couleur châssis : Noir</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-05B - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-05B+01" alt="144-05B 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-05B - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-05B+01" alt="SOL-100-144-05B 01"></span>
                     </div>
                 </div>
-                <br><strong>Réf. ID : 144-05C</strong> (Crème clair/Noir)
+                <br><strong>Réf. ID : SOL-100-144-05C</strong>
+                <div class="variant-recap">couleur : Crème clair - couleur châssis : Noir</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-05C - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-05C+01" alt="144-05C 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-05C - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-05C+01" alt="SOL-100-144-05C 01"></span>
                     </div>
                 </div>
             </div>
         </div>
 
         <!-- ========== Réf. 144 : BAOT-V ========== -->
-        <div class="chrono-section">
+        <div class="chrono-section" id="chap-144-06">
             <h2>Réf. 144 : BAOT-V <span class="date-badge">10-1979 / 03-1980</span></h2>
         </div>
         <div class="box-card">
             <div class="variant-block">
-                <strong style="font-size: 1.1rem; color: #4e3826;">BAOT-V</strong> <span class="box-dates">(10-1979 / 03-1980)</span> <strong style="font-size: 1.1rem; color: #4e3826;">Réf. ID : 144-06A</strong> <span class="variant-date">(10-1979 / 03-1980)</span>
-                <br><br><strong>Réf. ID : 144-06A</strong> (Crème clair/Noir)
+                <strong style="font-size: 1.1rem; color: #4e3826;">Boîte Noire (ouverture 2 faces) BAOT-V</strong> <span class="box-dates">(10-1979 / 03-1980)</span> <strong style="font-size: 1.1rem; color: #4e3826;">Réf. ID : 144-06(x)</strong> <span class="variant-date">(10-1979 / 03-1980)</span>
+                <br><br><strong>Réf. ID : SOL-100-144-06A</strong>
+                <div class="variant-recap">couleur : Crème clair - couleur châssis : Noir</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-06A - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-06A+01" alt="144-06A 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-06A - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-06A+01" alt="SOL-100-144-06A 01"></span>
                     </div>
                 </div>
             </div>
         </div>
 
         <!-- ========== Réf. 144 : BAOT-VI ========== -->
-        <div class="chrono-section">
+        <div class="chrono-section" id="chap-144-07">
             <h2>Réf. 144 : BAOT-VI <span class="date-badge">04-1980 / 11-1981</span></h2>
         </div>
         <div class="box-card">
             <div class="variant-block">
-                <strong style="font-size: 1.1rem; color: #4e3826;">BAOT-VI</strong> <span class="box-dates">(04-1980 / 11-1981)</span> <strong style="font-size: 1.1rem; color: #4e3826;">Réf. ID : 144-07(x)</strong> <span class="variant-date">(04-1980 / 11-1981)</span>
-                <br><br><strong>Réf. ID : 144-07A</strong> (Crème clair/Noir)
+                <strong style="font-size: 1.1rem; color: #4e3826;">Boîte Noire (ouverture 3 faces) BAOT-VI</strong> <span class="box-dates">(04-1980 / 11-1981)</span> <strong style="font-size: 1.1rem; color: #4e3826;">Réf. ID : 144-07(x)</strong> <span class="variant-date">(04-1980 / 11-1981)</span>
+                <br><br><strong>Réf. ID : SOL-100-144-07A</strong>
+                <div class="variant-recap">couleur : Crème clair - couleur châssis : Noir</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-07A - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-07A+01" alt="144-07A 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-07A - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-07A+01" alt="SOL-100-144-07A 01"></span>
                     </div>
                 </div>
-                <br><strong>Réf. ID : 144-07B</strong> (Jaune pâle/noir)
+                <br><strong>Réf. ID : SOL-100-144-07B</strong>
+                <div class="variant-recap">couleur : Jaune pâle - couleur châssis : Noir</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-07B - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-07B+01" alt="144-07B 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-07B - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-07B+01" alt="SOL-100-144-07B 01"></span>
                     </div>
                 </div>
             </div>
         </div>
 
         <!-- ========== Réf. 144 : BAOT-VII ========== -->
-        <div class="chrono-section">
+        <div class="chrono-section" id="chap-144-08">
             <h2>Réf. 144 : BAOT-VII <span class="date-badge">12-1981 / X-1983</span></h2>
         </div>
         <div class="box-card">
             <div class="variant-block">
-                <strong style="font-size: 1.1rem; color: #4e3826;">BAOT-VII</strong> <span class="box-dates">(12-1981 / X-1983)</span> <strong style="font-size: 1.1rem; color: #4e3826;">Réf. ID : 144-08A</strong> <span class="variant-date">(12-1981 / X-1983)</span>
-                <br><br><strong>Réf. ID : 144-08A</strong> (Jaune pâle/noir)
+                <strong style="font-size: 1.1rem; color: #4e3826;">socle noir BAOT-VII</strong> <span class="box-dates">(12-1981 / X-1983)</span> <strong style="font-size: 1.1rem; color: #4e3826;">Réf. ID : 144-08(x)</strong> <span class="variant-date">(12-1981 / X-1983)</span>
+                <br><br><strong>Réf. ID : SOL-100-144-08A</strong>
+                <div class="variant-recap">couleur : Jaune pâle - couleur châssis : Noir</div>
                 <div class="desc">
                     <div class="photos">
-                        <span class="photo-item" data-caption="144 - 144-08A - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-08A+01" alt="144-08A 01"></span>
+                        <span class="photo-item" data-caption="144 - SOL-100-144-08A - VOISIN 17CV Carène"><img src="https://placehold.co/400x300/e0d4c6/5a3e2b?text=144-08A+01" alt="SOL-100-144-08A 01"></span>
                     </div>
                 </div>
             </div>
